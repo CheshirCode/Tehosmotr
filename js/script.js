@@ -50,7 +50,7 @@ const objects = [
     comment: "",
   },
   {
-    name: "К 984 ЕО 147",
+    name: "К  ЕО 147",
     fullname: "DAF XF 530 FT",
     date: new Date("2027-05-22"),
     comment: "",
@@ -854,7 +854,7 @@ const objects2 = [
   {
     name: "К 984 ЕО 147",
     fullname: "DAF XF 530 FT",
-    date: new Date("2026-11-08"),
+    date: new Date("2028-11-22"),
     comment: "",
   },
   {
