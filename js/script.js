@@ -201,13 +201,13 @@ const objects = [
     comment: "",
   },
   {
-    name: "В 294 ВО 147",
+    name: "В  ВО 147",
     fullname: "SCANIA R410А 4X2 NA",
     date: new Date("2027-10-17"),
     comment: "",
   },
   {
-    name: "В 294 ЕУ 147",
+    name: "В  ЕУ 147",
     fullname: "SCANIA R410А 4X2 NA",
     date: new Date("2027-04-24"),
     comment: "",
@@ -386,7 +386,7 @@ const objects = [
   {
     name: "К 818 ОХ 147",
     fullname: "MERCEDES-BENZ ACTROS 1848 LS",
-    date: new Date("2027-04-24"),
+    date: new Date("2027-11-21"),
     comment: "",
   },
   {
@@ -1002,7 +1002,7 @@ const objects2 = [
     comment: "",
   },
   {
-    name: "В 294 ВО 147",
+    name: "В  ВО 147",
     fullname: "SCANIA R410А 4X2 NA",
     date: new Date("2028-08-04"),
     comment: "",
@@ -1010,7 +1010,7 @@ const objects2 = [
   {
     name: "В 294 ЕУ 147",
     fullname: "SCANIA R410А 4X2 NA",
-    date: new Date("2026-11-13"),
+    date: new Date("2028-11-22"),
     comment: "Ремонт",
   },
   {
