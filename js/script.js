@@ -201,13 +201,13 @@ const objects = [
     comment: "",
   },
   {
-    name: "В  ВО 147",
+    name: "В 294 ВО 147",
     fullname: "SCANIA R410А 4X2 NA",
     date: new Date("2027-10-17"),
     comment: "",
   },
   {
-    name: "В  ЕУ 147",
+    name: "В 294 ЕУ 147",
     fullname: "SCANIA R410А 4X2 NA",
     date: new Date("2027-04-24"),
     comment: "",
@@ -1002,7 +1002,7 @@ const objects2 = [
     comment: "",
   },
   {
-    name: "В  ВО 147",
+    name: "В 294 ВО 147",
     fullname: "SCANIA R410А 4X2 NA",
     date: new Date("2028-08-04"),
     comment: "",
