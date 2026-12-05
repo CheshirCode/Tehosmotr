@@ -764,7 +764,7 @@ const objects1 = [
   {
     name: "ВО 1025 78",
     fullname: "GRAY & ADAMS GA2F/9",
-    date: new Date("2026-12-25"),
+    date: new Date("2027-05-23"),
     comment: "",
   },
   {
