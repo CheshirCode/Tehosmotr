@@ -356,7 +356,7 @@ const objects = [
   {
     name: "К 632 ОВ 147",
     fullname: "MERCEDES-BENZ ACTROS 2648 LS",
-    date: new Date("2026-12-10"),
+    date: new Date("2027-12-01"),
     comment: "",
   },
   {
